@@ -1,0 +1,306 @@
+/* =======================================
+   RESET Y VARIABLES (TEMA SOLAR)
+   ======================================= */
+   :root {
+    --primary-color: #F59E0B; /* Naranja/Amarillo Solar (Atención total) */
+    --primary-hover: #D97706; /* Naranja más oscuro para hover */
+    --secondary-color: #0F172A; /* Azul Noche Oscuro (Paneles/Tecnología) */
+    --text-color: #334155; /* Gris Pizarra (Lectura cómoda) */
+    --bg-color: #FFFFFF;
+    --bg-light: #F8FAFC; /* Fondo muy ligeramente azulado/frío */
+    --font-main: 'Inter', sans-serif;
+    --max-width: 1200px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: var(--font-main);
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    line-height: 1.6;
+}
+
+img { max-width: 100%; height: auto; display: block; border-radius: 8px;}
+
+.container { width: 90%; max-width: var(--max-width); margin: 0 auto; }
+.text-center { text-align: center; }
+.bg-light { background-color: var(--bg-light); }
+
+/* =======================================
+   LOGO TEXTO (Temporal si no hay imagen)
+   ======================================= */
+.logo-text { font-size: 1.5rem; font-weight: 800; color: var(--secondary-color); letter-spacing: 1px;}
+.logo-text span { color: var(--primary-color); }
+.logo-text-footer { font-size: 1.5rem; font-weight: 800; color: #fff; letter-spacing: 1px;}
+.logo-text-footer span { color: var(--primary-color); }
+
+/* =======================================
+   BOTONES Y ETIQUETAS
+   ======================================= */
+.btn-primary, .btn-secondary {
+    display: inline-block;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 8px; /* Bordes un poco más suaves */
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #fff; /* Texto blanco sobre botón naranja */
+    box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4); /* Sombra que simula "resplandor" solar */
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.6);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+}
+
+.btn-secondary:hover { 
+    background-color: var(--secondary-color); 
+    color: #fff; 
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    background: linear-gradient(135deg, rgba(245,158,11,0.1), rgba(245,158,11,0.2));
+    color: #B45309;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    border: 1px solid rgba(245,158,11,0.3);
+}
+
+/* =======================================
+   HEADER Y MENÚ
+   ======================================= */
+.header { background-color: rgba(255,255,255,0.95); backdrop-filter: blur(10px); box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+.header-content { display: flex; justify-content: space-between; align-items: center; height: 80px; }
+.menu-toggle { display: block; font-size: 1.8rem; background: none; border: none; cursor: pointer; color: var(--secondary-color); }
+.nav { display: none; position: absolute; top: 80px; left: 0; width: 100%; background: #fff; box-shadow: 0 4px 6px rgba(0,0,0,0.05); padding: 20px 0; }
+.nav.active { display: block; }
+.nav-list { list-style: none; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.nav-list a { text-decoration: none; color: var(--secondary-color); font-weight: 500; transition: color 0.3s; }
+.nav-list a:hover { color: var(--primary-color); }
+
+/* =======================================
+   HERO SECTION
+   ======================================= */
+.hero { padding: 60px 0; overflow: hidden;}
+.hero-container { display: flex; flex-direction: column; gap: 40px; }
+.hero-text h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 20px; color: var(--secondary-color); letter-spacing: -1px;}
+.hero-text p { font-size: 1.1rem; margin-bottom: 30px; color: #475569;}
+.hero-buttons { display: flex; flex-direction: column; gap: 15px; }
+.hero-image img { border-radius: 16px; box-shadow: 0 20px 40px rgba(15, 23, 42, 0.15); }
+
+/* =======================================
+   SECCIONES COMUNES
+   ======================================= */
+.section-header { margin-bottom: 50px; }
+.section-header h2 { font-size: 2.2rem; color: var(--secondary-color); margin-bottom: 10px; }
+
+/* =======================================
+   SERVICIOS
+   ======================================= */
+.services { padding: 80px 0; }
+.services-grid { display: grid; grid-template-columns: 1fr; gap: 40px; }
+.service-card { 
+    background: #fff; 
+    border-radius: 16px; 
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05); 
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.03);
+}
+.service-card:hover { 
+    transform: translateY(-10px); 
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
+}
+.service-card img { border-radius: 0; width: 100%; height: 250px; object-fit: cover; }
+.card-content { padding: 30px; }
+.card-content h3 { color: var(--secondary-color); margin-bottom: 15px; font-size: 1.4rem; }
+.card-content p { margin-bottom: 20px; }
+.link-arrow { color: var(--primary-color); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; transition: gap 0.3s;}
+.link-arrow:hover { gap: 5px; }
+
+/* =======================================
+   BENEFICIOS
+   ======================================= */
+.benefits { padding: 80px 0; }
+.benefits-container { display: flex; flex-direction: column; gap: 40px; }
+.benefits-text h2 { font-size: 2.2rem; color: var(--secondary-color); margin-bottom: 20px; }
+.check-list { list-style: none; margin-top: 25px; }
+.check-list li { margin-bottom: 15px; font-size: 1.1rem; color: var(--secondary-color); font-weight: 500; display: flex; align-items: center; gap: 12px; }
+.check-icon { font-size: 1.3rem; }
+.benefits-image img { border-radius: 16px; box-shadow: -20px 20px 0px rgba(245, 158, 11, 0.1); }
+
+/* =======================================
+   PROYECTOS
+   ======================================= */
+.projects { padding: 80px 0; }
+.projects-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.project-item { position: relative; border-radius: 16px; overflow: hidden; cursor: pointer; }
+.project-item img { width: 100%; height: 350px; object-fit: cover; transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+.project-overlay {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: linear-gradient(to top, rgba(15,23,42,0.95), transparent);
+    padding: 40px 20px 20px; color: #fff;
+    transform: translateY(10px); opacity: 0; transition: all 0.3s ease;
+}
+.project-item:hover img { transform: scale(1.08); }
+.project-item:hover .project-overlay { transform: translateY(0); opacity: 1; }
+.project-overlay h4 { font-size: 1.3rem; margin-bottom: 5px; color: var(--primary-color); }
+
+/* =======================================
+   CTA Y FOOTER
+   ======================================= */
+.cta-section { 
+    background: linear-gradient(135deg, var(--secondary-color), #1e293b); 
+    color: #fff; 
+    padding: 100px 0; 
+}
+.cta-section h2 { font-size: 2.5rem; margin-bottom: 20px; color: #fff;}
+.cta-section p { margin-bottom: 35px; font-size: 1.2rem; opacity: 0.9; max-width: 700px; margin-left: auto; margin-right: auto;}
+.btn-large { font-size: 1.1rem; padding: 18px 40px; }
+
+.footer { background-color: #020617; color: #94a3b8; padding: 70px 0 20px; }
+.footer-grid { display: grid; grid-template-columns: 1fr; gap: 40px; margin-bottom: 50px; }
+.footer-brand p { margin-top: 15px; font-size: 0.95rem; }
+.footer h4 { color: #fff; margin-bottom: 20px; font-size: 1.2rem; }
+.footer-links ul { list-style: none; }
+.footer-links a { color: #94a3b8; text-decoration: none; display: block; margin-bottom: 12px; transition: color 0.3s; }
+.footer-links a:hover { color: var(--primary-color); }
+.footer-contact p { margin-bottom: 12px; }
+.footer-bottom { border-top: 1px solid #1e293b; padding-top: 20px; font-size: 0.85rem; }
+
+/* =======================================
+   ANIMACIONES
+   ======================================= */
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+.fade-in-up { animation: fadeInUp 0.8s ease forwards; opacity: 0; }
+.delay-1 { animation-delay: 0.3s; }
+
+/* =======================================
+   RESPONSIVE (DESKTOP)
+   ======================================= */
+@media (min-width: 768px) {
+    .menu-toggle { display: none; }
+    .nav { display: flex; align-items: center; position: static; box-shadow: none; padding: 0; width: auto; background: transparent; }
+    .nav-list { flex-direction: row; gap: 30px; }
+    
+    .hero-container, .benefits-container { flex-direction: row; align-items: center; justify-content: space-between; gap: 60px;}
+    .hero-text, .hero-image, .benefits-text, .benefits-image { flex: 1; }
+    .hero-text h1 { font-size: 3.8rem; }
+    .hero-buttons { flex-direction: row; }
+
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .projects-grid { grid-template-columns: repeat(3, 1fr); }
+    .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+} 
+/* =======================================
+   EFECTOS DINÁMICOS Y FONDOS (NUEVO)
+   ======================================= */
+
+/* 1. Fondo con patrón de puntos (Tecnología/Paneles) para secciones grises */
+.bg-light { 
+    background-color: #F8FAFC; 
+    /* Crea un patrón de puntos sutil */
+    background-image: radial-gradient(rgba(15, 23, 42, 0.05) 2px, transparent 2px);
+    background-size: 30px 30px;
+}
+
+/* 2. Animación de flotación suave */
+@keyframes flotar {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.img-dinamica {
+    animation: flotar 6s ease-in-out infinite;
+    /* Mejoramos la sombra para que parezca que se levanta */
+    box-shadow: -20px 20px 30px rgba(245, 158, 11, 0.15) !important;
+}
+
+/* 3. Degradado en el fondo de Beneficios para resaltarlo */
+.benefits {
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFFBEB 100%);
+}
+
+/* 4. Efecto de Brillo (Glow) dinámico en el botón principal */
+@keyframes resplandor {
+    0% { box-shadow: 0 0 5px rgba(245, 158, 11, 0.4); }
+    50% { box-shadow: 0 0 20px rgba(245, 158, 11, 0.8), 0 0 40px rgba(245, 158, 11, 0.2); }
+    100% { box-shadow: 0 0 5px rgba(245, 158, 11, 0.4); }
+}
+
+.btn-primary:hover {
+    animation: resplandor 2s infinite;
+    background-color: var(--primary-color);
+}
+
+/* 5. Efecto Zoom más agresivo en los proyectos */
+.project-item {
+    border: 3px solid transparent;
+    transition: border 0.3s ease;
+}
+.project-item:hover {
+    border: 3px solid var(--primary-color);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    transform: translateY(-5px);
+} 
+/* =======================================
+   TOP BANNER (CINTA DE ANUNCIO)
+   ======================================= */
+.top-announcement {
+    background: linear-gradient(90deg, var(--secondary-color), #1e293b); /* Fondo azul noche tech */
+    color: #f8fafc;
+    padding: 10px 0;
+    font-size: 0.9rem;
+    position: relative;
+    z-index: 101; /* Para que quede por encima de todo */
+}
+.top-announcement strong {
+    color: var(--primary-color); /* Naranja solar para resaltar la palabra gratis */
+}
+
+/* =======================================
+   HEADER Y MENÚ (ACTUALIZADO PARA RESALTAR)
+   ======================================= */
+.header { 
+    background-color: rgba(255, 255, 255, 0.98); /* Blanco casi sólido */
+    backdrop-filter: blur(10px); 
+    /* Esta es la magia: una sombra más pronunciada para que parezca un banner flotante */
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); 
+    border-bottom: 1px solid rgba(15, 23, 42, 0.05); /* Borde sutil */
+    position: sticky; 
+    top: 0; 
+    z-index: 100; 
+} 
+/* --- Resaltado del menú --- */
+.nav-resaltado {
+    color: #f59e0b; /* Color naranja similar al de tu logo */
+    background-color: #fef3c7; /* Fondo naranja muy claro */
+    padding: 6px 14px;
+    border-radius: 20px; /* Bordes redondeados estilo píldora */
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.nav-resaltado:hover {
+    background-color: #fde68a; /* Un poco más oscuro al pasar el mouse */
+    color: #d97706; 
+}
